@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="VocaBridge logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F766E" />
+      <stop offset="100%" stop-color="#14B8A6" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <!-- Friendly speech bubble -->
+  <path
+    d="M112 160c0-35.3 28.7-64 64-64h160c35.3 0 64 28.7 64 64v120c0 35.3-28.7 64-64 64H224l-78 60c-10.5 8.1-26 .6-26-12.6V344c-4.9-4.5-8-10.9-8-18V160z"
+    fill="#FFFFFF"
+  />
+  <!-- Sound wave bars inside bubble -->
+  <rect x="190" y="196" width="24" height="52" rx="12" fill="#0D9488" />
+  <rect x="234" y="162" width="24" height="120" rx="12" fill="#0F766E" />
+  <rect x="278" y="182" width="24" height="80" rx="12" fill="#0D9488" />
+  <rect x="322" y="206" width="24" height="32" rx="12" fill="#14B8A6" />
+</svg>
